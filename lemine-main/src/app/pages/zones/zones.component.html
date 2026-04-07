@@ -1,0 +1,202 @@
+<app-topbar title="Zones géofence" breadcrumb="3 zones actives"></app-topbar>
+
+<div class="zones-layout">
+  <div class="zones-sidebar">
+    <div class="zones-sidebar-header">
+      <div class="zones-sidebar-title">Mes zones</div>
+      <span style="font-size:11px;color:var(--color-text-muted);">3 / 10 max</span>
+    </div>
+
+    <div class="zone-list-item active">
+      <div class="zone-item-header">
+        <div class="zone-emoji">🏠</div>
+        <div class="zone-item-name">Maison</div>
+        <label class="zone-item-toggle">
+          <input type="checkbox" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="zone-item-coords">48.8566°N · 2.3522°E</div>
+      <div class="zone-item-meta">
+        <span class="zone-radius-tag">Rayon : 150m</span>
+        <span class="zone-members-count">1 membre présent</span>
+      </div>
+    </div>
+
+    <div class="zone-list-item">
+      <div class="zone-item-header">
+        <div class="zone-emoji">🎓</div>
+        <div class="zone-item-name">École Primaire</div>
+        <label class="zone-item-toggle">
+          <input type="checkbox" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="zone-item-coords">48.8600°N · 2.3480°E</div>
+      <div class="zone-item-meta">
+        <span class="zone-radius-tag">Rayon : 200m</span>
+        <span class="zone-members-count">1 membre présent</span>
+      </div>
+    </div>
+
+    <div class="zone-list-item">
+      <div class="zone-item-header">
+        <div class="zone-emoji">🏋️</div>
+        <div class="zone-item-name">Salle de sport</div>
+        <label class="zone-item-toggle">
+          <input type="checkbox" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="zone-item-coords">48.8540°N · 2.3560°E</div>
+      <div class="zone-item-meta">
+        <span class="zone-radius-tag">Rayon : 100m</span>
+        <span class="zone-members-count">Aucun membre</span>
+      </div>
+    </div>
+
+    <button class="zone-add-btn">+ Ajouter une zone</button>
+  </div>
+
+  <div class="zone-detail">
+    <div class="zone-detail-header">
+      <div>
+        <div class="zone-detail-title">🏠 Maison</div>
+        <div style="font-size:12px;color:var(--color-text-muted);margin-top:4px;">Zone principale — Zone mère : aucune</div>
+      </div>
+      <div class="zone-detail-actions">
+        <button class="btn-detail">Rapport</button>
+        <button class="btn-detail" style="color:#c0392b;border-color:#f5b8b7;">Supprimer</button>
+        <button class="btn-detail primary">Enregistrer</button>
+      </div>
+    </div>
+
+    <div class="zone-map-preview">
+      <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+        <rect width="680" height="220" fill="#f0ede8"/>
+        <line x1="0" y1="60" x2="680" y2="60" stroke="#e2ddd8" stroke-width="8"/>
+        <line x1="0" y1="140" x2="680" y2="140" stroke="#e2ddd8" stroke-width="12"/>
+        <line x1="120" y1="0" x2="120" y2="220" stroke="#e2ddd8" stroke-width="8"/>
+        <line x1="300" y1="0" x2="300" y2="220" stroke="#e2ddd8" stroke-width="6"/>
+        <line x1="480" y1="0" x2="480" y2="220" stroke="#e2ddd8" stroke-width="10"/>
+        <rect x="130" y="70" width="160" height="60" rx="4" fill="#e8e4de"/>
+        <rect x="310" y="70" width="160" height="60" rx="4" fill="#e8e4de"/>
+        <rect x="130" y="150" width="160" height="60" rx="4" fill="#e8e4de"/>
+        <rect x="310" y="150" width="160" height="60" rx="4" fill="#dde8df"/>
+        <text x="390" y="183" text-anchor="middle" font-size="10" fill="#6a9e6e" font-family="DM Sans">Parc</text>
+        <circle cx="220" cy="140" r="70" fill="#22c49a" fill-opacity="0.12" stroke="#22c49a" stroke-width="2" stroke-dasharray="8,4"/>
+        <text x="220" y="118" text-anchor="middle" font-size="10" fill="#1a9070" font-family="DM Sans" font-weight="600">Zone Maison (150m)</text>
+        <circle cx="210" cy="145" r="12" fill="#22c49a" opacity="0.2"/>
+        <circle cx="210" cy="145" r="9" fill="#22c49a"/>
+        <text x="210" y="149" text-anchor="middle" font-size="8" fill="white" font-weight="600" font-family="DM Sans">M</text>
+        <circle cx="220" cy="140" r="4" fill="#1a9070"/>
+        <circle cx="220" cy="140" r="1.5" fill="white"/>
+        <line x1="580" y1="195" x2="650" y2="195" stroke="#aaa" stroke-width="1.5"/>
+        <text x="615" y="210" text-anchor="middle" font-size="9" fill="#888" font-family="DM Sans">200m</text>
+      </svg>
+    </div>
+
+    <div>
+      <div class="section-title" style="margin-bottom:12px;">Configuration de la zone</div>
+      <div class="zone-config-grid">
+        <div class="config-field">
+          <div class="config-label">Nom de la zone</div>
+          <input class="config-input" type="text" value="Maison">
+        </div>
+        <div class="config-field">
+          <div class="config-label">Rayon (mètres)</div>
+          <input class="config-input" type="number" value="150">
+        </div>
+        <div class="config-field">
+          <div class="config-label">Latitude</div>
+          <input class="config-input" type="text" value="48.856600" readonly>
+        </div>
+        <div class="config-field">
+          <div class="config-label">Longitude</div>
+          <input class="config-input" type="text" value="2.352200" readonly>
+        </div>
+        <div class="config-field">
+          <div class="config-label">Zone parente</div>
+          <select class="config-input">
+            <option>Aucune (zone principale)</option>
+            <option>Quartier Nord</option>
+          </select>
+        </div>
+        <div class="config-field">
+          <div class="config-label">ID de la zone</div>
+          <input class="config-input" type="text" value="zone_7f3a9b2c" readonly style="font-family:var(--font-mono);font-size:12px;">
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-title" style="margin-bottom:10px;">Membres associés (présence détectée)</div>
+      <div class="members-in-zone">
+        <div class="member-zone-card">
+          <div class="member-zone-avatar" style="background:#e8f8f3;color:#1a9070">MA</div>
+          <div>
+            <div style="font-size:13px;font-weight:500;">Maman</div>
+            <div style="font-size:11px;color:var(--color-text-muted);">Présente</div>
+          </div>
+        </div>
+        <div class="member-zone-card" style="opacity:0.5;">
+          <div class="member-zone-avatar" style="background:#e8f1fd;color:#1a56d6">PA</div>
+          <div>
+            <div style="font-size:13px;font-weight:500;">Papa</div>
+            <div style="font-size:11px;color:var(--color-text-muted);">Absent</div>
+          </div>
+        </div>
+        <div class="member-zone-card" style="opacity:0.5;">
+          <div class="member-zone-avatar" style="background:#fef3e2;color:#b86000">LÉ</div>
+          <div>
+            <div style="font-size:13px;font-weight:500;">Léa</div>
+            <div style="font-size:11px;color:var(--color-text-muted);">Absent</div>
+          </div>
+        </div>
+        <div class="member-zone-card" style="opacity:0.5;">
+          <div class="member-zone-avatar" style="background:#fdecea;color:#c0392b">TO</div>
+          <div>
+            <div style="font-size:13px;font-weight:500;">Tom</div>
+            <div style="font-size:11px;color:var(--color-accent-red);">Hors zone</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-title" style="margin-bottom:10px;">Règles d'alertes</div>
+      <div class="alert-rules">
+        <div class="alert-rule">
+          <div class="alert-rule-label">
+            Alerte sortie de zone
+            <span>Notifier quand un enfant sort de cette zone</span>
+          </div>
+          <label class="zone-item-toggle">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="alert-rule">
+          <div class="alert-rule-label">
+            Alerte entrée de zone
+            <span>Notifier quand un membre entre dans cette zone</span>
+          </div>
+          <label class="zone-item-toggle">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="alert-rule">
+          <div class="alert-rule-label">
+            Rapport quotidien
+            <span>Générer un rapport de présence chaque soir à 21h</span>
+          </div>
+          <label class="zone-item-toggle">
+            <input type="checkbox">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
